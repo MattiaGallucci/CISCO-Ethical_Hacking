@@ -1,0 +1,222 @@
+{
+  "main": {
+    "id": "f14b56cbc01bb9c7",
+    "type": "split",
+    "children": [
+      {
+        "id": "388113fc0e317397",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a68be25bd9477ca0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "02_Teoria/ricognizione-attiva-e-passiva.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ricognizione-attiva-e-passiva"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "1065e64cb398a15c",
+    "type": "split",
+    "children": [
+      {
+        "id": "d2fee9645ad7aba4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7d17b39f809c0f4d",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Esplora file"
+            }
+          },
+          {
+            "id": "54a6771c0abaecfd",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Ricerca"
+            }
+          },
+          {
+            "id": "9b0cd0d4426d4350",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Segnalibri"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "d083d1792aa4c989",
+    "type": "split",
+    "children": [
+      {
+        "id": "ab4b0ed4a03872b8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7c546a98b0fb4903",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "02_Teoria/analisi-api-e-documentazione-tecnica.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Riferimenti"
+            }
+          },
+          {
+            "id": "c55ca9fd169107a9",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Collegamenti in uscita"
+            }
+          },
+          {
+            "id": "7bf6dfa1b1b22cfb",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etichette"
+            }
+          },
+          {
+            "id": "938b005b88e14bba",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Tutte le proprietà"
+            }
+          },
+          {
+            "id": "8d33056823063431",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Struttura"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Apri selettore rapido": false,
+      "graph:Apri vista grafo": false,
+      "canvas:Crea nuova lavagna": false,
+      "daily-notes:Apri nota giornaliera": false,
+      "templates:Inserisci modello": false,
+      "command-palette:Apri riquadro comandi": false,
+      "bases:Crea nuova Base": false
+    }
+  },
+  "active": "a68be25bd9477ca0",
+  "lastOpenFiles": [
+    "assets/obsidian-graph.png",
+    "assets/image.png",
+    "assets",
+    "README.md",
+    "04_MOC/MOC-Web-e-AppSec.md",
+    "02_Teoria/business-logic-error-handling-e-race-conditions.md",
+    "02_Teoria/directory-traversal-lfi-e-rfi.md",
+    "02_Teoria/csrf-clickjacking-e-open-redirect.md",
+    "02_Teoria/cross-site-scripting-xss.md",
+    "02_Teoria/command-e-ldap-injection.md",
+    "02_Teoria/sql-injection.md",
+    "02_Teoria/protocollo-http-e-gestione-sessioni.md",
+    "01_Comandi/feroxbuster.md",
+    "01_Comandi/ffuf.md",
+    "01_Comandi/gobuster.md",
+    "01_Comandi/sqlmap.md",
+    "01_Comandi/nc.md",
+    "01_Comandi/tcpdump.md",
+    "capitolo_06.md",
+    "04_MOC/MOC-Windows-e-Active-Directory.md",
+    "03_Playbook/cracking-wep-e-handshake-wpa2.md",
+    "02_Teoria/attacchi-alle-credenziali-e-exploit-chaining.md",
+    "02_Teoria/sicurezza-wireless-wep-wpa-e-rf.md",
+    "02_Teoria/attacchi-livello-2-3-dos-e-nac.md",
+    "02_Teoria/sicurezza-protocolli-rete-dns-snmp-smtp-ftp.md",
+    "02_Teoria/attacchi-active-directory-e-kerberos.md",
+    "02_Teoria/avvelenamento-llmnr-nbt-ns-e-smb.md",
+    "01_Comandi/proxmark3.md",
+    "Senza nome"
+  ]
+}
